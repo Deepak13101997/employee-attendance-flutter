@@ -1,0 +1,24 @@
+name: employee_attendance
+description: Employee Attendance App - Flutter migration of the Python KivyMD app (Android only).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3        # SQLite database (பழைய Python app-ன் அதே DB வகை)
+  path: ^1.9.0           # file path join செய்ய
+  provider: ^6.1.2       # state management
+  crypto: ^3.0.5         # SHA-256 / HMAC (பழைய password hash-ஐ verify செய்ய)
+  file_picker: ^8.1.2    # பழைய attendance.db file-ஐத் தேர்ந்தெடுக்க
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
